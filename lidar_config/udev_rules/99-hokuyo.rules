@@ -1,0 +1,3 @@
+# Hokuyo USB LiDAR — assigns consistent /dev/hokuyo device name
+# Replace idVendor/idProduct with values from lsusb output
+SUBSYSTEM=="tty", ATTRS{idVendor}=="15d1", ATTRS{idProduct}=="0000", SYMLINK+="hokuyo", MODE="0666"
